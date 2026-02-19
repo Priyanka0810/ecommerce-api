@@ -29,7 +29,7 @@ public class JwtServiceImpl implements IJwtService {
                 .claims(claims)
                 .subject(email)
                 .issuedAt(new Date(System.currentTimeMillis()))
-                .expiration(new Date(System.currentTimeMillis()*1000*60*50))
+                .expiration(new Date(System.currentTimeMillis()+1000*60*50))
                 .signWith(getKey())
                 .compact();
     }

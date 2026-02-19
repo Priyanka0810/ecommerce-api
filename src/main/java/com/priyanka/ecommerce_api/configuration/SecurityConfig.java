@@ -38,8 +38,8 @@ public class SecurityConfig {
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity http) throws Exception {
         http.csrf(AbstractHttpConfigurer::disable);
-//       ** cors - deploy with frontend to allow which origin can access out api **
-//        http.cors(cors->cors.configurationSource(request -> {
+//       ** cors - deploy with frontend to allow which origin cs out api **
+//        http.cors(cors->coan accesrs.configurationSource(request -> {
 //            CorsConfiguration config = new CorsConfiguration();
 //            config.addAllowedOrigin("http://localhost:4200/");
 //            config.addAllowedHeader("*");
